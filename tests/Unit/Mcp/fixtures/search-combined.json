@@ -1,0 +1,7 @@
+[
+    {"id": "function.strlen", "name": "strlen", "description": "Get string length", "tag": "refentry", "type": "Function", "methodName": "strlen"},
+    {"id": "function.mb-strlen", "name": "mb_strlen", "description": "Get string length", "tag": "refentry", "type": "Function", "methodName": "mb_strlen"},
+    {"id": "function.ksort", "name": "ksort", "description": "Sort an array by key in ascending order", "tag": "refentry", "type": "Function", "methodName": "ksort"},
+    {"id": "arrayobject.ksort", "name": "ArrayObject::ksort", "description": "Sort the entries by key", "tag": "refentry", "type": "Function", "methodName": "ksort"},
+    {"id": "datetime.format", "name": "DateTimeInterface::format", "description": "Returns date formatted according to given format", "tag": "refentry", "type": "Function", "methodName": "format"}
+]
